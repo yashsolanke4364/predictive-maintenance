@@ -1,0 +1,95 @@
+{
+  "roc_auc": 0.9746,
+  "pr_auc": 0.8881,
+  "brier_score": 0.0077,
+  "ece": 0.0042,
+  "f1_at_0_5": 0.8571,
+  "train_rows": 6400,
+  "cal_rows": 1600,
+  "test_rows": 2000,
+  "positive_rate": 0.0339,
+  "features": [
+    "Type_Encoded",
+    "Air_Temperature_K",
+    "Process_Temperature_K",
+    "Rotational_Speed_RPM",
+    "Torque_Nm",
+    "Tool_Wear_Min",
+    "Temp_Delta_K",
+    "Power_W",
+    "Wear_Torque_Nm_min"
+  ],
+  "model_sha256": "e3a95a80f243bccccb27fb00cebe14762b353b153057c7372710e64c4c67adfb",
+  "reliability_curve": [
+    {
+      "bin_low": 0.0,
+      "bin_high": 0.1,
+      "mean_pred": 0.005,
+      "frac_pos": 0.0052,
+      "count": 1910
+    },
+    {
+      "bin_low": 0.1,
+      "bin_high": 0.2,
+      "mean_pred": 0.1332,
+      "frac_pos": 0.0588,
+      "count": 17
+    },
+    {
+      "bin_low": 0.2,
+      "bin_high": 0.3,
+      "mean_pred": 0.2378,
+      "frac_pos": 0.1429,
+      "count": 7
+    },
+    {
+      "bin_low": 0.3,
+      "bin_high": 0.4,
+      "mean_pred": 0.3349,
+      "frac_pos": 0.25,
+      "count": 4
+    },
+    {
+      "bin_low": 0.4,
+      "bin_high": 0.5,
+      "mean_pred": 0.4488,
+      "frac_pos": 0.25,
+      "count": 4
+    },
+    {
+      "bin_low": 0.5,
+      "bin_high": 0.6,
+      "mean_pred": 0.5479,
+      "frac_pos": 0.0,
+      "count": 2
+    },
+    {
+      "bin_low": 0.6,
+      "bin_high": 0.7,
+      "mean_pred": 0.6794,
+      "frac_pos": 1.0,
+      "count": 2
+    },
+    {
+      "bin_low": 0.7,
+      "bin_high": 0.8,
+      "mean_pred": 0.7772,
+      "frac_pos": 0.5,
+      "count": 2
+    },
+    {
+      "bin_low": 0.8,
+      "bin_high": 0.9,
+      "mean_pred": 0.868,
+      "frac_pos": 0.5,
+      "count": 2
+    },
+    {
+      "bin_low": 0.9,
+      "bin_high": 1.0,
+      "mean_pred": 0.9623,
+      "frac_pos": 1.0,
+      "count": 50
+    }
+  ]
+}

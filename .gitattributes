@@ -1,0 +1,9 @@
+# Normalize line endings: store LF in the repository, check out native on Windows.
+# Keeps `ruff format --check` deterministic between local Windows runs and Linux CI.
+* text=auto eol=lf
+
+# Binary artifacts must never be line-ending converted.
+*.joblib binary
+*.png binary
+*.jpg binary
+*.gif binary

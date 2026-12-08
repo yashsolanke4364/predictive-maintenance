@@ -1,0 +1,55 @@
+[project]
+name = "predictive-maintenance"
+version = "1.0.0"
+description = "Calibrated LightGBM + SHAP + HiGHS MILP Predictive Maintenance & Shift Optimizer"
+readme = "README.md"
+requires-python = ">=3.12"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = [
+    "E", "F", "I", "W", "UP", "B", "ANN", "S", "C4",
+    "SIM", "RET", "ARG", "PTH", "N", "PL", "TID", "RUF", "D",
+]
+ignore = ["E501"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "PLR2004", "D100", "D103"]
+"src/ui/*" = ["PLR0913", "PLR0915", "PLR0917"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+disallow_untyped_defs = true
+disallow_any_explicit = true
+warn_unreachable = true
+no_implicit_reexport = true
+
+[[tool.mypy.overrides]]
+module = [
+    "shap.*",
+    "lightgbm.*",
+    "plotly.*",
+    "scipy.*",
+    "sklearn.*",
+    "joblib.*",
+]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q --cov=src --cov=streamlit_app --cov-branch --cov-report=term-missing --cov-fail-under=95"
+markers = [
+    "slow: performance benchmark tests",
+]
