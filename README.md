@@ -4,8 +4,10 @@ A decision-support demo for CNC maintenance teams: **predict** failure-state lik
 telemetry snapshot, **explain** a result with calibrated SHAP attributions, then **optimize** a
 technician-constrained repair queue using a HiGHS mixed-integer solver.
 
-**Deployment:** Not currently deployed. This workspace has no configured Git remote or live
-Streamlit URL; no deployment or CI result is claimed.
+**Live demo:** [Predictive Maintenance & Shift Optimizer](https://predictive-maintenance-yash4364.streamlit.app/)
+
+**Deployment:** Public Streamlit Community Cloud app, deployed from `main` using
+`streamlit_app.py` and Python 3.12. The remote CI result has not been verified.
 
 ## 1. Vertical
 
@@ -90,7 +92,7 @@ These are synthetic-benchmark results, not expected real-plant performance. The 
 is largely determined from the same sensor readings, so high discrimination does not demonstrate
 transfer to real operating conditions. See [MODEL_CARD.md](MODEL_CARD.md).
 
-The local non-slow suite reports **96.12% combined line-and-branch coverage** using:
+The local non-slow suite reports **95.53% combined line-and-branch coverage** using:
 
 ```powershell
 .\.venv\Scripts\pytest.exe -m "not slow"
@@ -139,8 +141,9 @@ once per Streamlit server process.
   visibly flagged as outside training support.
 - This is a public demonstration app without authentication or multi-tenant isolation; uploaded
   data must not be sensitive. See [SECURITY.md](SECURITY.md).
-- The worktree contains a CI workflow, but it has not been run remotely. GitHub publishing,
-  Streamlit deployment, screenshots, and a live URL remain undone.
+- The repository contains a CI workflow, but its remote result has not been verified.
+- The app is deployed at
+  [predictive-maintenance-yash4364.streamlit.app](https://predictive-maintenance-yash4364.streamlit.app/).
 
 ## Related audits
 
