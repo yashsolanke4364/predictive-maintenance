@@ -7,7 +7,8 @@ technician-constrained repair queue using a HiGHS mixed-integer solver.
 **Live demo:** [Predictive Maintenance & Shift Optimizer](https://predictive-maintenance-yash4364.streamlit.app/)
 
 **Deployment:** Public Streamlit Community Cloud app, deployed from `main` using
-`streamlit_app.py` and Python 3.12. The remote CI result has not been verified.
+`streamlit_app.py` and Python 3.12. GitHub Actions runs lint, type, security, and test checks
+for Python 3.12 and 3.13; [view workflow runs](https://github.com/yashsolanke4364/predictive-maintenance/actions/workflows/ci.yml).
 
 ## 1. Vertical
 
@@ -141,7 +142,8 @@ once per Streamlit server process.
   visibly flagged as outside training support.
 - This is a public demonstration app without authentication or multi-tenant isolation; uploaded
   data must not be sensitive. See [SECURITY.md](SECURITY.md).
-- The repository contains a CI workflow, but its remote result has not been verified.
+- CI workflow results are available on
+  [GitHub Actions](https://github.com/yashsolanke4364/predictive-maintenance/actions/workflows/ci.yml).
 - The app is deployed at
   [predictive-maintenance-yash4364.streamlit.app](https://predictive-maintenance-yash4364.streamlit.app/).
 
